@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+
+<style>
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #E0E7FF;
+        padding: 10px 40px;
+      }
+
+    .logo img {
+        width: 250px;
+        height: auto;
+        }
+
+    .nav-menu {
+        display: flex;
+        gap: 50px;
+        list-style: none;
+        }
+
+    .nav-menu a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        }
+
+    .nav-menu a:hover {
+        color: dodgerblue;
+        }
+    
+    .about-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 50px;
+        }
+        
+    .text-section {
+        flex: 1;
+        }
+    .text-section h4 {
+        color: blue;
+        font-size: 16px;
+        }
+    .text-section h1 {
+        font-size: 42px;
+        line-height: 1.4;
+        color: #111111;
+        }
+    .text-section p {
+        text-align: justify;
+        font-size: 20px;
+        gap:20px;
+    }
+    .image-section {
+        flex: 1;
+        }
+    .image-section img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 15px;
+        }
+    hr {
+       border: none;
+       height: 3px;
+       background-color: #372AAC;
+       width: 90%;
+       margin: 20px auto;
+        }
+
+   .galeri {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .contain {
+      width: 150px;
+      height:200px;
+      padding: 12px;
+      background: #f1f5f9;
+      border-radius: 10px;
+      flex-direction: column;
+      align-items: center; 
+      text-align: center;
+      padding: 15px;
+    }
+
+    .contain img {
+      width: 100%;
+      height: 150px;
+      object-fit: fill;
+    }
+    h2 {
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      background-color:dodgerblue;
+    }
+
+</style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="E:\HTML Practices\Topic 11\Logo.png" alt="Learn Go Go Logo">
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="E:\HTML Practices\Topic 11\Homepage.html">Home</a></li>
+            
+            <li><a href="E:\HTML Practices\Topic 11\About Us.html">About Us</a></li>
+
+            <li><a href="E:\HTML Practices\Topic 11\Course.html">Course</a></li>
+
+            <li><a href="E:\HTML Practices\Topic 11\Contact us.html">Contact</a></li>
+        </ul>
+    </nav>
+
+
+<p>
+    <div class="second">
+    <section class="about-section">
+        <div class="text-section">
+            <h4>How It Started</h4>
+            <h1>Let Study, Go Go Go</h1>
+            <p>"The whole art of teaching is only the art of awakening the natural curiosity of young minds for the purpose of satisfying it afterwards; curiosity itself can be vivid and wholesome only in proportion as the mind is contented and happy." — Anatole France</p>
+        </div>
+        <div class="image-section">
+
+            <img src="https://www.vbest.edu.my/wp-content/uploads/2023/10/2.jpg.webp" alt="Students learning together">
+
+        </div>
+    </section>
+</div>
+</p>
+
+<hr>
+
+<h2>Popular Instructor</h2>
+
+<div class="galeri">
+    <div class="contain">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfxPwghd-5swnyIniPQlscEilLj3DcsBOs2eUSKTuLng&s=10" alt="Instructor1">
+      <p>Sir John Dah</p>
+    </div>
+
+    <div class="contain">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs9AvyRIC0sDvVDPwmKL309HwFfxXV6h8MSzuCEDrvFT_XPPP8ds3EnQA&s=10" alt="Aktiviti2">
+      <p>Sir Henrie</p>
+    </div>
+
+    <div class="contain">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi3HZLPwSMnQd7bDa-302UNLsgKtl5516VY4D8oNFT7MepsDMIKhweJg&s=10" alt="Aktiviti3">
+      <p>Miss Mellissa</p>
+    </div>
+
+    <div class="contain">
+      <img src="https://www.shutterstock.com/image-photo/malay-school-teacher-classroom-wearing-260nw-1102373756.jpg" alt="Aktiviti4">
+      <p>Mrs Khadijah</p>
+    </div>
+
+    <div class="contain">
+      <img src="https://c.superprof.com/i/m/17460440/600/20230226191310/17460440.webp" alt="Aktiviti5">
+      <p>Mrs Mariam</p>
+    </div>
+
+</div>
+
+<footer>
+    <div>
+    <p>&copy Learn Go Go Go</p>
+    </div>
+</footer>
+
+</body>
+</html>
